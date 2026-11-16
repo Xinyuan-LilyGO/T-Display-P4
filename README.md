@@ -271,10 +271,12 @@ program has opened the serial port.
 
 ## Pin Overview
 
-Board pin definitions are provided in the device-driver configuration files:
+Board pin definitions are provided in the device-driver configuration files. Select the configuration matching your hardware version:
 
-- [`t_display_p4_config.h`](./libraries/lilygo_device_driver/src/device/t_display_p4/t_display_p4_config.h)
-- [`t_display_p4_keyboard_config.h`](./libraries/lilygo_device_driver/src/device/t_display_p4/t_display_p4_keyboard_config.h)
+- [T-Display-P4 V1.0 pin definitions (`v1/config.h`)](https://github.com/Xinyuan-LilyGO/lilygo_device_driver/blob/main/src/device/t_display_p4/v1/config.h)
+- [T-Display-P4 V2.0 pin definitions (`v2/config.h`)](https://github.com/Xinyuan-LilyGO/lilygo_device_driver/blob/main/src/device/t_display_p4/v2/config.h)
+- [V1 keyboard expansion pin definitions (`v1/keyboard_expansion_config.h`)](https://github.com/Xinyuan-LilyGO/lilygo_device_driver/blob/main/src/device/t_display_p4/v1/keyboard_expansion_config.h)
+- [V2 keyboard expansion pin definitions (`v2/keyboard_expansion_config.h`)](https://github.com/Xinyuan-LilyGO/lilygo_device_driver/blob/main/src/device/t_display_p4/v2/keyboard_expansion_config.h)
 
 ## Project Materials
 

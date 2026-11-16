@@ -263,10 +263,12 @@ Example Configuration
 
 ## 引脚总览
 
-板级引脚定义位于设备驱动配置文件中：
+板级引脚定义位于设备驱动配置文件中，请根据实际硬件版本选择对应配置：
 
-- [`t_display_p4_config.h`](./libraries/lilygo_device_driver/src/device/t_display_p4/t_display_p4_config.h)
-- [`t_display_p4_keyboard_config.h`](./libraries/lilygo_device_driver/src/device/t_display_p4/t_display_p4_keyboard_config.h)
+- [T-Display-P4 V1.0 引脚定义（`v1/config.h`）](https://github.com/Xinyuan-LilyGO/lilygo_device_driver/blob/main/src/device/t_display_p4/v1/config.h)
+- [T-Display-P4 V2.0 引脚定义（`v2/config.h`）](https://github.com/Xinyuan-LilyGO/lilygo_device_driver/blob/main/src/device/t_display_p4/v2/config.h)
+- [V1 键盘扩展板引脚定义（`v1/keyboard_expansion_config.h`）](https://github.com/Xinyuan-LilyGO/lilygo_device_driver/blob/main/src/device/t_display_p4/v1/keyboard_expansion_config.h)
+- [V2 键盘扩展板引脚定义（`v2/keyboard_expansion_config.h`）](https://github.com/Xinyuan-LilyGO/lilygo_device_driver/blob/main/src/device/t_display_p4/v2/keyboard_expansion_config.h)
 
 ## 项目资料
 
