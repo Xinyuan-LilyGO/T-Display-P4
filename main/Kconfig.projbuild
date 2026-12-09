@@ -29,6 +29,8 @@ menu "Example Configuration"
                 bool "nfc-rfal_st25r3916"
             config EXAMPLE_BUILD_SCREEN_TCA8418_LVGL_TOUCH_DRAW
                 bool "screen_tca8418_lvgl_touch_draw"
+            config EXAMPLE_BUILD_SCREEN_LVGL_TOUCH_TEST
+                bool "screen_lvgl_touch_test"
             config EXAMPLE_BUILD_ETHERNET_IPERF
                 bool "ethernet_iperf"
 

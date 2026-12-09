@@ -53,6 +53,7 @@ dependencies:
     version: "9.5.0"
     matches:
       - if: "$CONFIG{EXAMPLE_BUILD_SCREEN_TCA8418_LVGL_TOUCH_DRAW} == True"
+      - if: "$CONFIG{EXAMPLE_BUILD_SCREEN_LVGL_TOUCH_TEST} == True"
 
   espressif/ethernet_init:
     version: "1.3.0"
