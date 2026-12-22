@@ -146,6 +146,7 @@ To flash prebuilt firmware, refer to Espressif's official [ESP firmware online f
 | --- | --- | --- |
 | [`LilygoBox`](https://github.com/Xinyuan-LilyGO/lilygobox-espidf/releases/latest) | `0x0 (merged)` | Latest factory firmware for T-Display-P4 |
 | [`[T-Display-P4][coprocessor_download_mode]`](<./firmware/[T-Display-P4][coprocessor_download_mode]>) | `0x0` | Main-device preparation firmware for coprocessor download mode |
+| [`[T-Display-P4][network-adapter]`](<./firmware/[T-Display-P4][network-adapter]>) | `0x0` | Network-adapter firmware for the ESP32-C6 wireless coprocessor (v2.12.3) |
 | [`[T-Display-P4][edge_agent]`](<./firmware/[T-Display-P4][edge_agent]>) | `0x0` | Edge Agent application firmware |
 | [`[T-Display-P4][xiaozhi]`](<./firmware/[T-Display-P4][xiaozhi]>) | `0x0` | Xiaozhi application firmware |
 
@@ -194,7 +195,7 @@ Before flashing, follow Espressif's official [`chipInfoDump` instructions](https
 
 Flashing procedure:
 
-1. Download the network-adapter firmware matching the fitted coprocessor from the latest [`LilygoBox` release](https://github.com/Xinyuan-LilyGO/lilygobox-espidf/releases/latest).
+1. Download the network-adapter firmware matching the fitted coprocessor from [`firmware/[T-Display-P4][network-adapter]`](<./firmware/[T-Display-P4][network-adapter]>) or the latest [`LilygoBox` release](https://github.com/Xinyuan-LilyGO/lilygobox-espidf/releases/latest).
 2. Power off the device and connect the USB-to-UART adapter as shown above.
 3. Power the T-Display-P4 normally and confirm again that the main device is running and has printed `Coprocessor preparation completed`.
 4. **Put the coprocessor into download mode:** hold the coprocessor `BOOT` button, press and release its `RESET` button once, and then release the `BOOT` button.
